@@ -11,7 +11,7 @@ body:
     attributes:
       label: Offrun version
       description: Settings, About.
-      placeholder: "6.6.5"
+      placeholder: "6.6.9"
     validations:
       required: true
   - type: dropdown
@@ -40,8 +40,10 @@ body:
         - Claude Code
         - Codex
         - Antigravity (agy)
-        - Grok Build
+        - Grok
         - Muse Code
+        - Kimi Code
+        - OpenCode
         - None, it is not about an agent
   - type: textarea
     id: steps

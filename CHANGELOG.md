@@ -1,6 +1,37 @@
 # Changelog
 
-Every Offrun release, newest first. Download the latest from [offrun.dev](https://offrun.dev/download/?utm_source=github&utm_medium=referral&utm_campaign=repo-2026-11); the same notes are at [offrun.dev/changelog](https://offrun.dev/changelog/).
+Every Offrun release, newest first. Download the latest from [offrun.dev](https://offrun.dev/download/?utm_source=github&utm_medium=referral&utm_campaign=repo-2026-12); the same notes are at [offrun.dev/changelog](https://offrun.dev/changelog/).
+
+## 6.6.9, 5 December 2026
+
+- Sidebar: new Hide chats setting (Settings > Appearance > Sidebar) lists only projects, folders and worktrees; click one to open its chats.
+- Open as many new chats as you want. An empty chat is not saved: it goes when you close its tab or restart.
+- Chat history button in the chat header lists this folder's chats, newest first, with agent logos.
+- Tabs have one fixed width, with the title on the left and the close button on the right.
+- Cleaner sidebar and icons: tighter rows, full-row highlights and matching icon sizes across the header, tool column and chat list.
+- Auto picks the model faster.
+- Terminal: selecting text with the mouse copies it when Copy on select is on.
+- Fixes: chat names no longer show model tags, untitled chats wait for a name in the list, and agent installs run side by side.
+
+## 6.6.8, 4 December 2026
+
+- Auto picks a model for each message, now also in scheduled chats.
+- Browser preview: Cmd-W, Cmd-T and Cmd-Shift-T stay in the preview and close or reopen the right tab.
+- Jobs: clearer progress, and a job made of short steps is no longer stopped as stuck.
+- Files tab shows only what was made for you; logs, data and code sit in one closed section.
+- Codex answers no longer show broken source marks in chats.
+- Fixes: Environment variables shows why a name is refused, Reduce Motion keeps the welcome slides still, and Cmd-Shift-Delete deletes the open chat.
+
+## 6.6.6, 25 November 2026
+
+- test_db: history rows carry app_name since the history redesign
+- chat-join test reads where the view ends once the glide settles
+- Bring the test suite back in line with main's recent changes
+- Keep icons.js in alphabetical order
+- Files list: show the files answers hand over, by name
+- Chat: drop the stopped-before-answer notice under the last note
+- Keep the view still when a plan step folds or opens
+- Answer icons say what they do on hover and share one height
 
 ## 6.6.5, 13 November 2026
 
